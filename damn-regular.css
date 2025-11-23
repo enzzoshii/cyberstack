@@ -1,0 +1,9 @@
+@font-face {
+	font-family: 'DAMN-Regular';
+	src: url('../fonts/damn-regular.eot'); /* IE 9 Compatibility Mode */
+	src: url('../fonts/damn-regular.eot?#iefix') format('embedded-opentype'), /* IE < 9 */
+		url('../fonts/damn-regular.woff2') format('woff2'), /* Super Modern Browsers */
+		url('../fonts/damn-regular.woff') format('woff'), /* Firefox >= 3.6, any other modern browser */
+		url('../fonts/damn-regular.ttf') format('truetype'), /* Safari, Android, iOS */
+		url('../fonts/damn-regular.svg#damn-regular') format('svg'); /* Chrome < 4, Legacy iOS */
+}
